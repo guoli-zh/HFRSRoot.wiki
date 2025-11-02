@@ -22,3 +22,4 @@ make
   - 几何构建：创建出的几何结构文件用于后续MC模拟过程。
   - 处理MC模拟得到的Hit：
 2. 数据分析
+[text](https://root.cern/doc/v636/group__Geometry.html)
